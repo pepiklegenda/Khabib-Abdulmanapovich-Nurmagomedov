@@ -104,7 +104,7 @@ Taktéž mi dosti pomohla s celkovým JS. něco z CSS i HTML, ale bylo to buď n
 Instalace a spuštění
 Pro zprovoznění webu na vašem lokálním počítači:
 
-Naklonujte si repozitář: git clone [odkaz na repo]
+Naklonujte si repozitář: git clone [odkaz na repo] ----- Důležité: Aby tento příkaz fungoval, musíte mít v počítači nainstalovaný program jménem Git. Pokud ho nemáte, počítač nebude slovu "git" rozumět.
 
 Otevřete složku v libovolném editoru (doporučuji VS Code).
 
