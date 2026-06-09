@@ -3,7 +3,7 @@
 ## Úvod
 **Název projektu:** The Eagle - Undisputed 29-0
 **Popis tématu:** Interaktivní scrollytelling webová prezentace věnovaná odkazu neporaženého šampiona UFC Khabiba Nurmagomedova. Cílem projektu bylo vytvořit prémiový, atmosférický web s důrazem na plynulé animace a vizuální storytelling bez použití jakýchkoliv frameworků.
-**Živý web (GitHub Pages):** [ZDE DOPLŇ ODKAZ NA SVŮJ WEB]
+**Živý web (GitHub Pages):** [https://pepiklegenda.github.io/Khabib-Abdulmanapovich-Nurmagomedov/]
 
 ## Použité technologie
 * **Základ:** Čisté HTML5, CSS3 a Vanilla JavaScript (ES6+).
